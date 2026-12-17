@@ -1,0 +1,28 @@
+ table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 850px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background-color: #333;
+      color: white;
+    }
+
+     .won {
+      color: #16743b;
+      font-weight: bold;
+    }
+    .nominated {
+      color: #8a6100;
+    }
+
+    img{
+      width: 500px;
+      height: 500px;
+    }
